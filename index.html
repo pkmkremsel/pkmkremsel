@@ -27,15 +27,15 @@
             text-align: center;
         }
 
-.profile-image {
-    width: 120px;
-    height: 120px;
-    border-radius: 50%;
-    background-image: url('https://direktori.vokasi.unair.ac.id/wp-content/uploads/2024/07/WhatsApp-Image-2022-10-17-at-12.26.38-Puskesmas-Krembangan-768x527.jpeg');
-    background-size: cover;
-    background-position: center;
-    margin: 0 auto 20px;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        .profile-image {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background-image: url('https://direktori.vokasi.unair.ac.id/wp-content/uploads/2024/07/WhatsApp-Image-2022-10-17-at-12.26.38-Puskesmas-Krembangan-768x527.jpeg');
+            background-size: cover;
+            background-position: center;
+            margin: 0 auto 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
         }
 
         h1 {
@@ -88,7 +88,7 @@
         .icon {
             width: 24px;
             height: 24px;
-            opacity: 0.8;
+            opacity: 0.9;
         }
 
         .social-links {
@@ -150,21 +150,21 @@
         <h1>Puskesmas Krembangan Selatan</h1>
         <p class="description">SELAMAT DATANG</p>
         
-        <a href="https://ehealth.surabaya.go.id/pendaftaranv2/?fbclid=PAQ0xDSwMSKuJleHRuA2FlbQIxMQABp-xpMxPsuNodNi2g9r0kr2olnyAAVSr_evZufwqn2lzCY3cyZD0ZOVhGoOnF_aem_YxxATgPVxMhBGW0Nme5WFQ" class="link-button">
+        <a href="https://ehealth.surabaya.go.id/pendaftaranv2/" class="link-button">
             <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zM7 10h5v5H7z"/>
             </svg>
             Pendaftaran Online
         </a>
         
-        <a href="https://share.google/6UKnSA2IxnYxxUH5j" class="link-button">
-            <svg class="icon" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-                <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-                <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
-                <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+        <!-- Edukasi Puskesmas (Google Drive) -->
+        <a href="https://drive.google.com/drive/folders/1nAwPqjC0ZvRQsOy55IgIDlgfYS8W-aUm" class="link-button">
+            <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#4285F4" d="M12 2l4.242 7.5H7.758L12 2z"/>
+                <path fill="#34A853" d="M7.758 9.5L3.516 17h8.484L7.758 9.5z"/>
+                <path fill="#FBBC05" d="M16.242 9.5L20.484 17H12l4.242-7.5z"/>
             </svg>
-            Pengaduan Online
+            Edukasi Puskesmas
         </a>
         
         <a href="https://webskrining.bpjs-kesehatan.go.id/skrining" class="link-button">
@@ -181,18 +181,16 @@
             Youtube 
         </a>
 
-         <a href="https://www.facebook.com/share/16qxZZWE23/" class="link-button">
+        <a href="https://www.facebook.com/share/16qxZZWE23/" class="link-button">
             <svg class="icon" viewBox="0 0 24 24" fill="#1877F2">
                 <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
             </svg>
             Facebook
         </a>
-            </a>
-        </div>
     </div>
 
     <script>
-        // Tambahkan efek animasi saat halaman dimuat
+        // Animasi muncul
         document.addEventListener('DOMContentLoaded', function() {
             const elements = document.querySelectorAll('.link-button, .social-link');
             elements.forEach((element, index) => {
@@ -205,20 +203,6 @@
                 }, index * 100);
             });
         });
-
-        // Fungsi untuk mengganti link sesuai kebutuhan
-        function updateLinks() {
-            // Ganti URL berikut sesuai dengan link yang sebenarnya
-            const links = {
-                'pendaftaran': 'https://ehealth.surabaya.go.id/pendaftaranv2/',
-                'pengaduan': 'https://share.google/6UKnSA2IxnYxxUH5j',
-                'skrining': 'https://webskrining.bpjs-kesehatan.go.id/skrining',
-                'youtube': 'https://youtube.com/@promkeskremsel2023?si=FoktlC3IjCJDLe7t',
-                'facebook': 'https://www.facebook.com/share/16qxZZWE23/'
-            };
-            
-            console.log('Link sudah sesuai dengan kebutuhan Puskesmas');
-        }
     </script>
 </body>
 </html>
